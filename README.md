@@ -1,4 +1,4 @@
-# PhantomTrace
+# PhantomTrace v2
 
 Instagram takipçi / takip edilen listelerinin zaman içindeki değişimini lokal olarak izler.
 Şifre girilmez; tarayıcıda açık oturumun kullanılır. Veri yalnızca `127.0.0.1` üzerindeki Flask sunucusuna gider.
@@ -30,3 +30,7 @@ Durdurmak: konsolda `window.__phantomStop = true`
 - Otomatik veri çekme Instagram Kullanım Koşulları'na aykırıdır; hesabın geçici kısıtlanabilir veya kapatılabilir. Ana hesabını riske atma, gecikmeleri düşürme.
 - Başkalarının listelerini izlemek mahremiyet ve etik açıdan hassastır; yalnızca meşru amaçlarla kullan.
 - `phantomtrace.db` dosyası taranan kullanıcıların listelerini içerir; paylaşma, GitHub'a yükleme (`.gitignore`'a ekle).
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
